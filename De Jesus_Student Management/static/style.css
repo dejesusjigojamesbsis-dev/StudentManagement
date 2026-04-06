@@ -1,0 +1,104 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+/* Flash message */
+.flash {
+    text-align: center;
+    padding: 10px;
+    background-color: #2ecc71;
+    color: white;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+/* Form labels and input */
+form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn-add, .btn-submit, .btn-back, .btn-edit, .btn-delete {
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Add button */
+.btn-add {
+    background-color: #3498db;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+.btn-add:hover { background-color: #2980b9; }
+
+/* Submit button */
+.btn-submit { background-color: #2ecc71; border: none; cursor: pointer; }
+.btn-submit:hover { background-color: #27ae60; }
+
+/* Back button */
+.btn-back { background-color: #7f8c8d; display: inline-block; margin-top: 10px; }
+.btn-back:hover { background-color: #606c76; }
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+thead {
+    background-color: #3498db;
+    color: white;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover { background-color: #f1f1f1; }
+
+/* Action buttons */
+.btn-edit { background-color: #2ecc71; }
+.btn-edit:hover { background-color: #27ae60; }
+
+.btn-delete { background-color: #e74c3c; }
+.btn-delete:hover { background-color: #c0392b; }
